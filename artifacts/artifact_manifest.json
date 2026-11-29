@@ -1,0 +1,49 @@
+{
+    "storage": "Google Drive",
+    "models": {
+        "improved_gru_256_model.keras": {
+            "file_id": "1iYruaukY8zLidZedOfQlUb-e9rI_0dDQ",
+            "size_bytes": 80788627
+        },
+        "cnn_model.keras": {
+            "file_id": "1NV4kLF218gD93KKZr4njGEZ4QL4ak1S5",
+            "size_bytes": 78018404
+        },
+        "ann_model.keras": {
+            "file_id": "1Nf1b2skZgLdzilbXCTnLoKYcENvemLMJ",
+            "size_bytes": 77028805
+        },
+        "attention_model.keras": {
+            "file_id": "1tdgU9ozmBwHKNCjXYegnLIHogk9nTq3T",
+            "size_bytes": 77951143
+        },
+        "gru_model.keras": {
+            "file_id": "1u5X7u18AXlZZd66uby-9TcQ8IkICVS0N",
+            "size_bytes": 78223497
+        },
+        "lstm_model.keras": {
+            "file_id": "1My1MWdkqH1U4SakcPqXAOkomMRlzasGd",
+            "size_bytes": 78613646
+        }
+    },
+    "preprocessing": {
+        "tokenizer.pkl": {
+            "file_id": "1kfsDHFTZfXNGe9zxaGGU4JabbF2s14f0",
+            "size_bytes": 18569304
+        }
+    },
+    "datasets": {
+        "train_cleaned.parquet": {
+            "file_id": "1HdVDVgz5uonc4HMgLo2L0nZjFRv_g10s",
+            "size_bytes": 363148553
+        },
+        "validation_cleaned.parquet": {
+            "file_id": "1YFxd9Bt9feY7np4w97nP4L1wxQqVbnm3",
+            "size_bytes": 19854956
+        },
+        "test_cleaned.parquet": {
+            "file_id": "1cxaErbMp13g_SvkeI9Q0-4IjLlaKeoI0",
+            "size_bytes": 19620993
+        }
+    }
+}

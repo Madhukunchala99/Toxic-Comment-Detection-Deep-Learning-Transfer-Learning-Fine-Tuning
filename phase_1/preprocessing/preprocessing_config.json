@@ -1,0 +1,7 @@
+{
+    "max_sequence_length": 200,
+    "max_vocab_size": 50000,
+    "padding": "post",
+    "truncating": "post",
+    "oov_token": "<OOV>"
+}
